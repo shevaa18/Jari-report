@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jari Investment Landscape Report — March 2026</title>
+<meta name="description" content="Global fundraising landscape analysis for neighborhood social platforms. Investment research report for Jari, a Saudi neighborhood social networking app.">
+
+<!-- Fonts: Sora (Madinah Cultivator) + Satoshi (body) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- Skip Link -->
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<!-- Sticky Navigation -->
+<nav class="nav" id="nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo" aria-label="Jari Report - scroll to top">
+      <span class="nav-logo-mark">J</span>
+      <span class="nav-logo-text">Jari Report</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#summary">Summary</a>
+      <a href="#market">Market</a>
+      <a href="#companies">Companies</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#investors">Investors</a>
+      <a href="#regional">Regional</a>
+      <a href="#insights">Insights</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+
+<!-- ====== HERO ====== -->
+<section class="hero" id="hero">
+  <!-- Animated background mesh -->
+  <canvas id="meshCanvas" class="hero-mesh"></canvas>
+  <div class="hero-inner">
+    <div class="hero-badge">Investment Research Report</div>
+    <h1 class="hero-title">Jari Investment<br>Landscape Report</h1>
+    <p class="hero-subtitle">Global Fundraising Landscape for Neighborhood Social Platforms</p>
+    <div class="hero-meta">
+      <span class="hero-date">March 2026</span>
+      <span class="hero-sep">·</span>
+      <span>Madinah Tech Cultivator</span>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-card">
+        <span class="stat-value" data-count="27">0</span>
+        <span class="stat-label">Comparable Companies</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" data-count="29">0</span>
+        <span class="stat-label">Funding Deals Analyzed</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" data-count="48">0</span>
+        <span class="stat-label">Investor Profiles</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" data-count="6">0</span>
+        <span class="stat-label">Regions Covered</span>
+      </div>
+    </div>
+</div>
+</section>
+
+<!-- ====== EXECUTIVE SUMMARY ====== -->
+<section class="section" id="summary">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <h2>Executive Summary</h2>
+    </div>
+    <div class="summary-grid">
+      <div class="summary-card summary-highlight">
+        <div class="summary-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <h3>Modest Early-Stage Capital</h3>
+        <p>Neighborhood social platforms typically raise <strong>$0.3M–$20M</strong> at early stages. Without Nextdoor's outlier rounds, the sector raises only <strong>~$10–30M per year globally</strong>. MENA deals are even smaller: $200K–$500K at pre-seed.</p>
+      </div>
+      <div class="summary-card">
+        <div class="summary-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+        <h3>MENA Is Early but Primed</h3>
+        <p>No MENA neighborhood app has raised beyond Seed. <strong>Hayi (UAE)</strong> is the only funded direct comparable at $325K+. Vision 2030 and smart city initiatives create strong tailwinds for Saudi community tech.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== MARKET OVERVIEW ====== -->
+<section class="section section-alt" id="market">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <h2>Market Overview</h2>
+    </div>
+    <div class="market-intro">
+      <p>The neighborhood social networking space is a niche but globally persistent category. Unlike viral social media, these platforms grow slowly, require local density to generate value, and face a classic "cold start" problem. The most successful instances are hyper-regional — Nextdoor in the US, Nebenan.de in Germany, Hoplr in Belgium, Karrot in South Korea.</p>
+      <p>The 2020–2022 COVID period produced a genuine surge in community platform usage and renewed investor interest, but the sector has not produced a second Nextdoor-scale outcome. Most international analogs have raised modest total capital ($1M–$20M).</p>
+    </div>
+    <div class="chart-container">
+      <h3 class="chart-title">Estimated Annual Funding in Community/Neighborhood Social Platforms</h3>
+      <p class="chart-subtitle">Data from 2012 onwards. Excludes Nextdoor's $170M+ growth rounds. Early-stage and mid-stage rounds only.</p>
+      <div class="chart-wrapper">
+        <canvas id="fundingByYear"></canvas>
+      </div>
+    </div>
+    <div class="market-stats-row">
+      <div class="market-stat">
+        <span class="market-stat-value">$736M+</span>
+        <span class="market-stat-label">Nextdoor total raised (outlier)</span>
+      </div>
+      <div class="market-stat">
+        <span class="market-stat-value">$10–30M</span>
+        <span class="market-stat-label">Annual sector total (ex-Nextdoor)</span>
+      </div>
+      <div class="market-stat">
+        <span class="market-stat-value">$325K</span>
+        <span class="market-stat-label">Largest MENA neighborhood app round</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== COMPARABLE COMPANIES ====== -->
+<section class="section" id="companies">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <h2>Comparable Companies</h2>
+    </div>
+    <p class="section-desc">Curated selection of the most relevant neighborhood and community social platforms globally. Showing companies with funding rounds from 2018 onwards, prioritizing recent activity (2024–2026).</p>
+
+    <div class="table-controls">
+      <div class="filter-group">
+        <label for="regionFilter">Region</label>
+        <select id="regionFilter">
+          <option value="all">All Regions</option>
+          <option value="usa">USA</option>
+          <option value="europe">Europe</option>
+          <option value="mena">MENA</option>
+          <option value="asia">Asia-Pacific</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="table-wrapper">
+      <table class="data-table" id="companiesTable">
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th>Country</th>
+            <th>Founded</th>
+            <th>Early-Stage Funding</th>
+            <th>Deal Info</th>
+          </tr>
+        </thead>
+        <tbody id="companiesBody">
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">* For companies that later raised hundreds of millions or went public (e.g., Nextdoor, Karrot), only early-stage rounds are shown as benchmarks.</p>
+  </div>
+</section>
+
+<!-- ====== FUNDING TIMELINE ====== -->
+<section class="section section-alt" id="timeline">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <h2>Funding Deals Timeline</h2>
+    </div>
+    <p class="section-desc">Funding rounds from 2012 onwards across neighborhood and community social platforms. Bubble size represents deal amount. Color indicates region.</p>
+    <div class="chart-container">
+      <div class="chart-legend-custom">
+        <span class="legend-item"><span class="legend-dot" style="background:#00CCA3"></span> USA</span>
+        <span class="legend-item"><span class="legend-dot" style="background:#2B7FFF"></span> Europe</span>
+        <span class="legend-item"><span class="legend-dot" style="background:#f59e0b"></span> MENA</span>
+        <span class="legend-item"><span class="legend-dot" style="background:#a78bfa"></span> Asia-Pacific</span>
+        <span class="legend-item"><span class="legend-dot" style="background:#6b7280"></span> Other</span>
+      </div>
+      <div class="chart-wrapper chart-wrapper-lg">
+        <canvas id="fundingTimeline"></canvas>
+      </div>
+    </div>
+    <div class="timeline-highlights">
+      <div class="highlight-card">
+        <span class="highlight-year">2012–2013</span>
+        <p>Nextdoor raises $100M+ across multiple rounds — Benchmark, Greylock, Kleiner Perkins establish the category.</p>
+      </div>
+      <div class="highlight-card">
+        <span class="highlight-year">2016–2018</span>
+        <p>European wave: Nebenan.de raises €21.5M; Hoplr and Peanut get first institutional backing.</p>
+      </div>
+      <div class="highlight-card">
+        <span class="highlight-year">2020–2025</span>
+        <p>COVID boosts community platforms. MENA enters: Hayi raises pre-seed ($325K) and seed. India's Shuru raises Series A ($3.37M).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== INVESTOR LANDSCAPE ====== -->
+<section class="section" id="investors">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <h2>Investor Landscape</h2>
+    </div>
+
+    <!-- MENA Investors -->
+    <h3 class="subsection-title" id="mena-investors">MENA Investors & Funds</h3>
+    <p class="section-desc">Key investors active in the Saudi Arabia and broader MENA startup ecosystem, with relevance to Jari's fundraising stage.</p>
+    <div class="investor-grid" id="menaInvestorGrid">
+    </div>
+
+    <!-- Global Investors -->
+    <h3 class="subsection-title" id="global-investors" style="margin-top:var(--space-16)">Global Investors in Community Platforms</h3>
+    <p class="section-desc">International VCs and strategic investors who have backed neighborhood and community social networking platforms.</p>
+    <div class="investor-grid" id="globalInvestorGrid">
+    </div>
+  </div>
+</section>
+
+<!-- ====== REGIONAL ANALYSIS ====== -->
+<section class="section section-alt" id="regional">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">06</span>
+      <h2>Regional Analysis</h2>
+    </div>
+    <div class="regional-grid">
+      <div class="regional-card">
+        <div class="regional-flag">🇺🇸</div>
+        <h3>United States</h3>
+        <ul>
+          <li>Nextdoor dominates with ~$736M raised and NYSE listing — consuming 90%+ of all US dollars deployed in this sector</li>
+          <li>Typical Pre-Seed: $1–3M · Seed: $3–10M · Series A: $10–20M</li>
+          <li>Adjacent plays: Citizen ($133M, safety focus), Hoodline ($10M, local news), Neighborland ($1.2M, civic engagement)</li>
+          <li>Key investors: Benchmark, Greylock, Kleiner Perkins, Sequoia, True Ventures</li>
+        </ul>
+      </div>
+      <div class="regional-card">
+        <div class="regional-flag">🇪🇺</div>
+        <h3>Europe</h3>
+        <ul>
+          <li>Most Nextdoor-like analogs globally: Nebenan.de (Germany, €25M+), Hoplr (Belgium, €5M+), Streetlife (UK, acquired by Nextdoor)</li>
+          <li>Typical Seed: €1–5M · Series A: €5–16M</li>
+          <li>Media groups (Burda) and real estate developers (Matexi) are key strategic investors — not traditional VCs</li>
+          <li>Hoplr's GovTech B2B model (local governments pay) is the most innovative revenue approach</li>
+        </ul>
+      </div>
+      <div class="regional-card regional-card-highlight">
+        <div class="regional-flag">🇸🇦</div>
+        <h3>MENA / Saudi Arabia</h3>
+        <ul>
+          <li><strong>No MENA neighborhood app has raised beyond Seed stage</strong> — massive whitespace opportunity</li>
+          <li>Hayi (UAE) is the only funded direct comparable: $325K pre-seed (2021) + undisclosed seed (2024)</li>
+          <li>Typical trajectory: $200K–$500K pre-seed → $1–3M seed → $5–10M Series A</li>
+          <li>Vision 2030, smart city initiatives (NEOM, ROSHN), and 450M+ population create strong tailwinds</li>
+          <li>Key investors: Plus VC, STV, Impact46, Nama Ventures, Flat6Labs, Wa'ed, SVC</li>
+        </ul>
+      </div>
+      <div class="regional-card">
+        <div class="regional-flag">🇮🇳</div>
+        <h3>India & Asia-Pacific</h3>
+        <ul>
+          <li>India is the most active emerging market: Shuru ($3.37M Series A, 10M+ installs), Lokal ($27.5M), MyGate ($67M)</li>
+          <li>South Korea's Karrot (Danggeun Market) is a unicorn ($2.7B) — hyperlocal marketplace + community</li>
+          <li>Typical Seed: $0.5–3M · Series A: $3–10M (India); significantly larger in Korea/Singapore</li>
+          <li>Key investors: KRAFTON India, Omidyar Network, Reinventure Group (Australia)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== KEY INSIGHTS ====== -->
+<section class="section" id="insights">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">07</span>
+      <h2>Key Insights for Jari</h2>
+    </div>
+    <div class="insights-grid">
+      <div class="insight-card">
+        <span class="insight-number">1</span>
+        <h3>Target $200K–$500K Pre-Seed</h3>
+        <p>Align with MENA norms. Hayi raised $325K for its UAE MVP. Use this to prove neighborhood density in Medina before scaling. Consider Flat6Labs RSP, Nama Ventures, or Oqal Angel Network for first institutional capital.</p>
+      </div>
+      <div class="insight-card">
+        <span class="insight-number">2</span>
+        <h3>Pursue Strategic Investors Early</h3>
+        <p>In every market, neighborhood apps attracted strategic backers: real estate (Matexi → Hoplr), media (Burda → Nebenan.de), insurance (Belfius → Hoplr). For Jari, consider Saudi real estate developers (ROSHN, Dar Al Arkan), telecom (STC), and health insurance (Tawuniya, Bupa Arabia).</p>
+      </div>
+      <div class="insight-card">
+        <span class="insight-number">3</span>
+        <h3>Build the GovTech Revenue Path</h3>
+        <p>Hoplr's B2B model (150+ local governments paying for citizen engagement) is the most sustainable approach. Saudi Arabia's municipal digitization agenda (Balady platform, Vision 2030 Social Development pillar) creates a clear GovTech opportunity.</p>
+      </div>
+      <div class="insight-card">
+        <span class="insight-number">4</span>
+        <h3>Leverage Vision 2030 Alignment</h3>
+        <p>Jari sits at the intersection of social cohesion, community engagement, and digital transformation — all Vision 2030 priorities. Programs like Misk Accelerator (no equity), TAQADAM, and Sanabil Accelerator provide non-dilutive early capital and ecosystem access.</p>
+      </div>
+    </div>
+
+    <h3 class="subsection-title" style="margin-top:var(--space-12)">Hypotheses to Explore</h3>
+    <div class="hypotheses-grid">
+      <div class="hypothesis-card">
+        <span class="hypothesis-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 1 1 7.072 0l-.548.547A3.374 3.374 0 0 0 12 18.469V18a3.374 3.374 0 0 0-.986-2.314l-.548-.547z"/></svg>
+        </span>
+        <h4>Faza'a as a Differentiator</h4>
+        <p>Jari's planned charitable platform (Faza'a) could become a unique differentiator in fundraising — no global neighborhood app has successfully integrated charitable giving as a revenue stream. If validated, this could attract impact-focused investors like Omidyar Network or Wa'ed's social innovation pillar.</p>
+      </div>
+      <div class="hypothesis-card">
+        <span class="hypothesis-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3.055 11H5a2 2 0 0 1 2 2v1a2 2 0 0 0 2 2 2 2 0 0 1 2 2v2.945M8 3.935V5.5A2.5 2.5 0 0 0 10.5 8h.5a2 2 0 0 1 2 2 2 2 0 1 0 4 0 2 2 0 0 1 2-2h1.064M15 20.488V18a2 2 0 0 1 2-2h3.064M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+        </span>
+        <h4>Madinah-First Could Be Strength</h4>
+        <p>Starting in Madinah (rather than Riyadh or Jeddah) may actually be an advantage — smaller city = faster network density, religious tourism creates unique use cases (pilgrim community services), and less competition from existing apps. Hoplr proved this "small-city-first" model in Belgium.</p>
+      </div>
+      <div class="hypothesis-card">
+        <span class="hypothesis-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </span>
+        <h4>ROSHN Partnership Potential</h4>
+        <p>ROSHN (PIF-backed, $10B+ residential developer) is building 100,000+ homes across Saudi Arabia. If Jari can demonstrate value in connecting residents within ROSHN communities, this could mirror the Matexi-Hoplr model — with significantly larger scale and government backing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== SOURCES ====== -->
+<section class="section section-alt" id="sources">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-number">08</span>
+      <h2>Sources</h2>
+    </div>
+    <div class="sources-grid">
+      <div class="source-group">
+        <h4>Company & Funding Data</h4>
+        <ul>
+          <li><a href="https://forgeglobal.com/nextdoor_ipo/" target="_blank" rel="noopener noreferrer">Forge Global — Nextdoor Pre-IPO Data</a></li>
+          <li><a href="https://techcrunch.com/2012/07/24/benchmark-greylock-and-others-go-in-for-18-6m-on-nextdoor-a-facebook-for-local-communities/" target="_blank" rel="noopener noreferrer">TechCrunch — Nextdoor Series C</a></li>
+          <li><a href="https://dealbook.nytimes.com/2013/10/29/nextdoor-a-start-up-raises-60-million/" target="_blank" rel="noopener noreferrer">NYT DealBook — Nextdoor Series E</a></li>
+          <li><a href="https://www.eu-startups.com/2018/03/neighbourhood-network-nebenan-de-secures-e16-million-for-the-european-expansion/" target="_blank" rel="noopener noreferrer">EU-Startups — Nebenan.de Series A</a></li>
+          <li><a href="https://blog.hoplr.com/en/third-capital-round/" target="_blank" rel="noopener noreferrer">Hoplr Blog — Capital Rounds</a></li>
+          <li><a href="https://techcrunch.com/2020/05/05/social-network-for-women-peanut-raises-12m-series-a-amid-pandemic/" target="_blank" rel="noopener noreferrer">TechCrunch — Peanut Series A</a></li>
+          <li><a href="https://economictimes.com/tech/technology/krafton-india-backs-hyperlocal-community-app-shuru/articleshow/121334456.cms" target="_blank" rel="noopener noreferrer">Economic Times — Shuru Series A</a></li>
+        </ul>
+      </div>
+      <div class="source-group">
+        <h4>MENA Ecosystem</h4>
+        <ul>
+          <li><a href="https://www.wamda.com/2021/11/uae-based-neighbourhood-app-hayi-raises-325000-seed-round" target="_blank" rel="noopener noreferrer">Wamda — Hayi Pre-Seed Round</a></li>
+          <li><a href="https://www.wamda.com/2024/02/social-app-hayi-raises-undisclosed-seed-round" target="_blank" rel="noopener noreferrer">Wamda — Hayi Seed Round</a></li>
+          <li><a href="https://svc.com.sa/wp-content/uploads/FY_2024_Saudi_Arabia_Venture_Capital_Report_EN.pdf" target="_blank" rel="noopener noreferrer">SVC — Saudi Arabia VC Report 2024</a></li>
+          <li><a href="https://www.menabytes.com/plus-venture-capital/" target="_blank" rel="noopener noreferrer">MENAbytes — Plus VC Profile</a></li>
+          <li><a href="https://www.arabnews.com/node/2636161/business-economy" target="_blank" rel="noopener noreferrer">Arab News — SVC Ecosystem Update</a></li>
+          <li><a href="https://lakestar.com/news/social-networks-for-neighbours" target="_blank" rel="noopener noreferrer">Lakestar — Social Networks for Neighbours</a></li>
+        </ul>
+      </div>
+      <div class="source-group">
+        <h4>Investor Profiles</h4>
+        <ul>
+          <li><a href="https://www.indexventures.com/perspectives/peanut-leading-social-network-motherhood-announces-5m-funding-led-index-and-launches-community-women-trying-conceive/" target="_blank" rel="noopener noreferrer">Index Ventures — Peanut Investment</a></li>
+          <li><a href="https://www.burda.com/en/news/burda-acquires-majority-stake-social-network-neigh/" target="_blank" rel="noopener noreferrer">Burda — Nebenan.de Majority Stake</a></li>
+          <li><a href="https://hub.waveup.com/funds/stv" target="_blank" rel="noopener noreferrer">WaveUp — STV Fund Profile</a></li>
+          <li><a href="https://hub.waveup.com/funds/impact46" target="_blank" rel="noopener noreferrer">WaveUp — Impact46 Profile</a></li>
+          <li><a href="https://shizune.co/investors/marketplace-vc-funds-middle-east" target="_blank" rel="noopener noreferrer">Shizune — MENA VC Funds Directory</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- Gingo Banner -->
+<section class="gingo-banner">
+  <div class="gingo-banner-img-wrap">
+    <img src="./gingo-banner.jpg" alt="Gingo Partners" class="gingo-banner-img" loading="lazy">
+    <div class="gingo-banner-overlay"></div>
+    <div class="gingo-banner-content">
+  <span class="gingo-banner-text">
+    Powered by
+    <a href="https://gingopartners.com/" target="_blank" rel="noopener noreferrer" class="gingo-banner-link">
+      Gingo
+    </a>
+  </span>
+</div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span>Jari Investment Landscape Report · March 2026</span>
+    </div>
+    <div class="footer-links">
+      <span>Research compiled for fundraising purposes only. Not investment advice.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll to top -->
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top" title="Back to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<script src="./app.js"></script>
+</body>
+</html>
